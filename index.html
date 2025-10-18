@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Michael Alves</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main class="resume-container">
+            <section class="header">
+                <div class="photo">
+                    <img src="foto.jpeg" alt="Foto de perfil" />
+                </div>
+                <div class="info">
+                    <h1>Michael Alves</h1>
+                    <p><strong>Idade:</strong> 26 anos</p>
+                    <p><strong>Email:</strong> <a href="michaalvesreino@gmail.com">michaalvesreino@gmail.com</a></p>
+                    <p>
+                        <strong>LinkedIn:</strong>
+                        <a
+                            href="https://www.linkedin.com/in/michael-alves-6206881bb/"
+                            >www.linkedin.com/in/michael-alves</a
+                        >
+                    </p>
+                    <p>
+                        <strong>GitHub:</strong>
+                        <a href="https://github.com/michaelalves204"
+                            >https://github.com/michaelalves204</a
+                        >
+                    </p>
+
+                    <p>
+                        <strong>Artigos que escrevi:</strong>
+                        <a href="https://dev.to/michael_d_rei/concorrencia-e-paralelismo-em-ruby-2e2j"
+                            >dev.to</a
+                        >
+                    </p>
+                </div>
+            </section>
+
+            <section class="education">
+                <h2>Escolaridade</h2>
+                <div class="education-item">
+                    <p><strong>Nível:</strong> Ensino Superior Completo</p>
+                    <p>
+                        <strong>Curso:</strong> Bacharel em sistemas de
+                        informação
+                    </p>
+                    <p><strong>Duração:</strong> 4 anos</p>
+                    <p>
+                        <strong>Faculdade:</strong> Universidade Estadual De
+                        Goiás (UEG)
+                    </p>
+                    <p class="description">
+                        Durante o curso, aprofundei meus conhecimentos em
+                        engenharia de software, abordando paradigmas de
+                        programação em C, estruturas de dados e algoritmos.
+                        Aprendi sobre desenvolvimento e gestão de software
+                        utilizando Java. As aulas de arquitetura de software
+                        ampliaram minha visão sobre design de sistemas. As
+                        trocas com colegas fortaleceram minhas habilidades
+                        técnicas e colaborativas.
+                    </p>
+                </div>
+
+                <h2>Cursos</h2>
+                <div class="education-item">
+                        <strong>Curso:</strong> <a href="https://embarcados.com.br/seminario-linux-embarcado-2025/">Linux Embarcado 2025 - Edição Online <a/>
+                    </p>
+                    <p><strong>Duração:</strong> 8 horas</p>
+
+                </div>
+                <hr>
+                <div class="education-item">
+                        <strong>Curso:</strong> Desenvolvimento Ruby on Rails - Lucas Caton
+                    </p>
+                    <p><strong>Duração:</strong> 30 horas</p>
+                </div>
+            </section>
+
+            <section class="experience">
+                <h2>Experiências Profissionais</h2>
+                <div class="experience-item">
+                    <h3>Neomed</h3>
+                    <p >
+                        <strong>Tempo de atuação:</strong> <p id="time-performance-neomed"></p>
+                    </p>
+                    <p><strong>Cargo:</strong> Desenvolvedor backend </p>
+                    <p class="description">
+                        Atuação nos principais produtos voltados à telemedicina cardiológica e à inteligência artificial para predição de laudos médicos, utilizando tecnologias como Ruby on Rails, PostgreSQL, RabbitMQ, Python, Redis e serviços em nuvem do Google.
+                        Participação no desenvolvimento e manutenção de microserviços para integração com equipamentos de terceiros, além de aprimoramentos contínuos nos produtos, com foco em desempenho, estabilidade e novas funcionalidades voltadas ao paciente cardiológico.
+                    </p>
+                </div>
+
+                <hr>
+                <div class="experience-item">
+                    <h3>Galeritech</h3>
+                    <p >
+                        <strong>Tempo de atuação:</strong> <p id="time-performance-galeritech"></p>
+                    </p>
+                    <p><strong>Cargo:</strong> Desenvolvedor backend Sênior</p>
+                    <p class="description">
+                        Atuação em diversos produtos de diferentes domínios, com foco na manutenção e evolução de sistemas legados.
+                        Responsável pela implementação de novas funcionalidades, atualização de projetos existentes e desenvolvimento de testes automatizados para garantir a qualidade e a confiabilidade do código.
+                        Utilização de tecnologias como Ruby on Rails, Elixir, Redis, PostgreSQL, Node.js e serviços em nuvem AWS.
+                    </p>
+                </div>
+            </section>
+
+            <section class="about-me">
+                <h2>Considerações sobre mim</h2>
+                <p>
+                    Sou um profissional apaixonado por tecnologia e inovação, sempre em busca de aprender novas ferramentas e entregar resultados além do esperado.
+                    Valorizo a boa comunicação com o cliente para identificar as melhores soluções, priorizando desempenho, performance e custo-benefício nas entregas de software.
+                    Prezo pelo trabalho em equipe e pela clareza na comunicação.
+                    Também gosto de contribuir com a comunidade por meio de projetos open source, como o <a href="https://github.com/michaelalves204/palantir_pg">palantir_pg</a>, uma ferramenta de linha de comando (CLI) para o PostgreSQL desenvolvida por mim.
+                </p>
+            </section>
+        </main>
+
+        <script>
+            const neomedEntryYear = 2022;
+            const galeritechEntryYear = 2024;
+            const currentYear = new Date().getFullYear();
+            const timeNeomedPerformance = currentYear - neomedEntryYear;
+
+            document.getElementById("time-performance-neomed").textContent =
+                `${timeNeomedPerformance} anos`;
+
+            const timeGaleritechPerformance = currentYear - galeritechEntryYear;
+
+            document.getElementById("time-performance-galeritech").textContent =
+                `${timeGaleritechPerformance} ano`;
+        </script>
+    </body>
+</html>
